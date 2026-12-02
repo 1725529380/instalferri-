@@ -1,0 +1,619 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de Cotización Rápida — INSTALFERRI S.A.S.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="db3c5732526b7be4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#0F2537',
+        'brand-amber': '#F5B316',
+        'brand-coral': '#E85A34',
+        'light-primary': '#000F1D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F2537',
+        'light-on-primary-container': '#CFE5FD',
+        'light-secondary': '#7C5800',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBB22',
+        'light-on-secondary-container': '#271900',
+        'light-tertiary': '#881F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBD2',
+        'light-on-tertiary-container': '#3C0800',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9FA',
+        'light-on-background': '#1B1C1D',
+        'light-surface': '#FBF9FA',
+        'light-surface-dim': '#DBD9DB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#E9E8E9',
+        'light-surface-container-highest': '#E3E2E4',
+        'light-on-surface': '#1B1C1D',
+        'light-surface-variant': '#E0E2E9',
+        'light-on-surface-variant': '#43474C',
+        'light-outline': '#74777D',
+        'light-outline-variant': '#C3C7CD',
+        'light-inverse-surface': '#303032',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#B3C9E0',
+        'dark-primary': '#B3C9E0',
+        'dark-on-primary': '#1D3245',
+        'dark-primary-container': '#0F2537',
+        'dark-on-primary-container': '#CFE5FD',
+        'dark-secondary': '#FFC655',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#E8A800',
+        'dark-on-secondary-container': '#271900',
+        'dark-tertiary': '#FFB4A1',
+        'dark-on-tertiary': '#611300',
+        'dark-tertiary-container': '#490C00',
+        'dark-on-tertiary-container': '#FFDBD2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121315',
+        'dark-on-background': '#E3E2E4',
+        'dark-surface': '#121315',
+        'dark-surface-dim': '#121315',
+        'dark-surface-bright': '#38393B',
+        'dark-surface-container-lowest': '#0D0E10',
+        'dark-surface-container-low': '#1B1C1D',
+        'dark-surface-container': '#1F2021',
+        'dark-surface-container-high': '#292A2B',
+        'dark-surface-container-highest': '#343536',
+        'dark-on-surface': '#E3E2E4',
+        'dark-surface-variant': '#43474C',
+        'dark-on-surface-variant': '#C3C7CD',
+        'dark-outline': '#8D9197',
+        'dark-outline-variant': '#43474C',
+        'dark-inverse-surface': '#E3E2E4',
+        'dark-inverse-on-surface': '#303032',
+        'dark-inverse-primary': '#4C6075',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Red Hat Display"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700;800&amp;family=Commissioner:wght@400;500;600;700&amp;family=Reddit+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Wholesale Info Bar -->
+    <div class="bg-brand-navy text-light-on-primary border-b border-light-outline-variant/20">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">
+          Distribución mayorista para ferreterías, distribuidores y proyectos industriales
+        </p>
+        <div class="flex flex-wrap items-center gap-gutter-md font-mono text-mono-sm tabular-nums">
+          <a href="tel:0987848653" class="inline-flex items-center gap-gutter-xs text-light-on-primary hover:text-brand-amber transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+            <span>098 784 8653 / 095 874 2705</span>
+          </a>
+          <a href="mailto:instalferrisas@gmail.com" class="hidden sm:inline-flex items-center gap-gutter-xs text-light-on-primary hover:text-brand-amber transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+            <span>instalferrisas@gmail.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="../catalogo-comercial/CatalogoComercial.html" class="flex items-center gap-gutter-sm shrink-0">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <polygon points="20,2 36,11 36,29 20,38 4,29 4,11" fill="#0F2537"></polygon>
+            <polygon points="20,7 31,13.5 31,26.5 20,33 9,26.5 9,13.5" fill="#FFFFFF"></polygon>
+            <path d="M20 10L12 14.5V25.5L20 30V23.5L17 21.8V18.2L20 16.5V10Z" fill="#0F2537"></path>
+            <path d="M20 10L28 14.5V19L23 21.8V16.5L20 15V10Z" fill="#74777D"></path>
+            <path d="M28 20.5V25.5L20 30V24.5L23.5 22.5V20.5L28 20.5Z" fill="#E85A34"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-primary leading-none" data-design-text-token="title-lg">INSTALFERRI S.A.S.</span>
+            <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Soluciones que construyen</span>
+          </div>
+        </a>
+
+        <a href="../catalogo-comercial/CatalogoComercial.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Volver al catálogo</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 py-gutter-xl md:py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+
+        <!-- Page Intro -->
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">COTIZACIÓN MAYORISTA · RESPUESTA EN 24H</span>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-primary text-balance" data-design-text-token="display-lg">
+            Formulario de Cotización Rápida
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Complete los datos de su ferretería o distribuidora y marque las líneas de interés para recibir precios mayoristas y disponibilidad inmediata.
+          </p>
+        </div>
+
+        <!-- Detalle de Producto Destacado -->
+        <section aria-labelledby="featured-product-heading" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-5 bg-light-surface-container-low border-b lg:border-b-0 lg:border-r border-light-outline-variant p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">star</span>
+                <span data-design-text-token="label-sm">Producto destacado</span>
+              </span>
+              <span id="featured-tag" class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">PVC · ALTA PRESIÓN</span>
+            </div>
+            <div class="bg-light-surface-container-lowest rounded border border-light-outline-variant p-gutter-md h-56 flex items-center justify-center">
+              <img id="featured-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCpYZiXpaYdeEd7lJpb-eZhV-IFawAZVYg_OJ3TpxMvQTDsGSVrG16Q0pBZ9AEqmOTmnlejylCVJi1k2aDATNec9NF3VQKQwC26b7x8HjbtQgrFLpgzsXL2aHl5MW0uu0Hws8DV7qOJr4m6zYvJan6nU8FjRjhzGaExQrxSkFb1G1LplJraNG3br3cI_3prFgUXB-OSJc7qzm6Tab4FX1TjNrVuXZOyq_Ku_cKBCG9QNFg" alt="Tubería y Accesorios PVC SCH-40" class="w-full h-full object-contain" data-stitch-original-src="5e961ae3af09e4b2===../../images/pvc_sch40.jpg">
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Cambiar producto destacado">
+              <button type="button" data-featured-idx="0" class="featured-tab px-gutter-sm py-gutter-xs rounded bg-light-primary-container text-light-on-primary font-label text-label-sm">PVC SCH-40</button>
+              <button type="button" data-featured-idx="1" class="featured-tab px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low">Contra Incendios</button>
+              <button type="button" data-featured-idx="2" class="featured-tab px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low">Acero al Carbón S/C</button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 id="featured-product-heading" class="font-headline text-headline-md text-light-primary text-balance" data-design-text-token="headline-md">
+                Tubería y Accesorios PVC SCH-40
+              </h2>
+              <p id="featured-desc" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Línea de alta rotación para ferreterías y contratistas. Incluye tubería cédula 40, codos de 90° y 45°, tees, neplos, uniones universales y tapones de alta resistencia a presión.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm pt-gutter-sm">
+                <div class="p-gutter-sm rounded bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Diámetros</span>
+                  <span id="featured-diameters" class="font-mono text-mono-sm text-light-primary tabular-nums">Ø 1/2&#34; hasta 8&#34;</span>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Norma / Cédula</span>
+                  <span id="featured-norm" class="font-mono text-mono-sm text-light-primary">ASTM D-1785</span>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-light-on-surface-variant">Empaque mayorista</span>
+                  <span id="featured-pack" class="font-body text-body-md text-light-primary">Tubos 6 m / Cajas</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-on-surface-variant">Stock permanente para despacho inmediato</span>
+              <button id="featured-add-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_circle</span>
+                <span data-design-text-token="label-lg">Incluir en mi cotización</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Confirmation Banner (hidden until submit) -->
+        <div id="quote-feedback" class="hidden rounded-md border border-light-outline-variant bg-light-secondary-container/25 p-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">check_circle</span>
+            <p id="quote-feedback-text" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+              Solicitud preparada correctamente. Puede enviarla ahora por WhatsApp o correo electrónico.
+            </p>
+          </div>
+        </div>
+
+        <!-- Two-Column Form + Summary -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left: Form -->
+          <form id="quick-quote-form" class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-xl">
+
+            <!-- Section 1: Distributor Info -->
+            <section class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">1. Datos del distribuidor o ferretería</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Información para emitir su proforma comercial y coordinar despacho.</p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                  <label for="company-name" class="font-label text-label-sm text-light-on-surface">Razón social o nombre comercial *</label>
+                  <input id="company-name" type="text" required placeholder="Ej. Ferretería El Constructor S.A." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0">
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="company-ruc" class="font-label text-label-sm text-light-on-surface">RUC / Cédula</label>
+                  <input id="company-ruc" type="text" placeholder="1790000000001" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0 tabular-nums">
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="company-city" class="font-label text-label-sm text-light-on-surface">Ciudad de entrega *</label>
+                  <select id="company-city" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+                    <option value="Quito">Quito</option>
+                    <option value="Guayaquil">Guayaquil</option>
+                    <option value="Cuenca">Cuenca</option>
+                    <option value="Ambato">Ambato</option>
+                    <option value="Santo Domingo">Santo Domingo</option>
+                    <option value="Otra ciudad del país">Otra ciudad del país</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="company-phone" class="font-label text-label-sm text-light-on-surface">Teléfono / WhatsApp *</label>
+                  <input id="company-phone" type="tel" required placeholder="099 123 4567" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0 tabular-nums">
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="company-email" class="font-label text-label-sm text-light-on-surface">Correo electrónico</label>
+                  <input id="company-email" type="email" placeholder="compras@ferreteria.com" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0">
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 2: Product Lines -->
+            <section class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">2. Líneas de producto a cotizar</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Marque una o varias familias del tríptico y catálogo general.</p>
+              </div>
+
+              <div id="lines-checklist" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <!-- Populated by script -->
+              </div>
+            </section>
+
+            <!-- Section 3: Order Details & Priority -->
+            <section class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs pb-gutter-sm border-b border-light-outline-variant">
+                <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">3. Cantidades, medidas y prioridad</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Indique diámetros, longitudes o marcas preferidas si ya tiene un listado.</p>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="order-notes" class="font-label text-label-sm text-light-on-surface">Detalle de medidas o cantidades</label>
+                <textarea id="order-notes" rows="4" placeholder="Ej. 50 tubos PVC SCH-40 de 2 pulgadas, 3 cajas de pegamento Weld-On 705, cotizar bombas multietápicas..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-0"></textarea>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-surface">Tipo de solicitud</span>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                  <label class="flex items-center gap-gutter-sm p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low cursor-pointer">
+                    <input type="radio" name="priority" value="Despacho inmediato (24h)" checked class="text-light-primary focus:ring-0">
+                    <span class="font-body text-body-md text-light-on-surface">Despacho inmediato</span>
+                  </label>
+                  <label class="flex items-center gap-gutter-sm p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low cursor-pointer">
+                    <input type="radio" name="priority" value="Reposición programada" class="text-light-primary focus:ring-0">
+                    <span class="font-body text-body-md text-light-on-surface">Reposición semanal</span>
+                  </label>
+                  <label class="flex items-center gap-gutter-sm p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low cursor-pointer">
+                    <input type="radio" name="priority" value="Lista de precios distribuidor" class="text-light-primary focus:ring-0">
+                    <span class="font-body text-body-md text-light-on-surface">Lista de precios</span>
+                  </label>
+                </div>
+              </div>
+            </section>
+
+            <div class="pt-gutter-sm flex flex-wrap items-center gap-gutter-md">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg text-brand-amber" aria-hidden="true">fact_check</span>
+                <span data-design-text-token="label-lg">Generar resumen de cotización</span>
+              </button>
+              <button id="reset-form-btn" type="button" class="px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">
+                <span data-design-text-token="label-lg">Limpiar formulario</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Right: Live Summary & Direct Send -->
+          <aside class="lg:col-span-5 flex flex-col gap-gutter-lg sticky top-24">
+            <div class="bg-light-primary-container text-light-on-primary rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm border-b border-light-on-primary-container/20 pb-gutter-sm">
+                <h2 class="font-headline text-title-lg" data-design-text-token="title-lg">Resumen de solicitud</h2>
+                <span id="summary-count" class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm tabular-nums">0 líneas</span>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-primary-container">Distribuidor</span>
+                <p id="summary-company" class="font-body text-body-md text-light-on-primary">Pendiente de ingresar</p>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-primary-container">Ciudad y modalidad</span>
+                <p id="summary-city" class="font-body text-body-md text-light-on-primary">Quito · Despacho inmediato (24h)</p>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-on-primary-container">Líneas seleccionadas</span>
+                <ul id="summary-lines" class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-primary-container">
+                  <li>Ninguna línea seleccionada aún.</li>
+                </ul>
+              </div>
+
+              <div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-on-primary-container/20">
+                <a id="whatsapp-submit-link" href="https://wa.me/593987848653" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Enviar por WhatsApp</span>
+                </a>
+                <a id="email-submit-link" href="mailto:instalferrisas@gmail.com" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded border border-light-on-primary-container/40 text-light-on-primary font-label text-label-lg hover:bg-light-on-primary/10 transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+                  <span data-design-text-token="label-lg">Enviar por correo</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-secondary uppercase" data-design-text-token="mono-sm">ATENCIÓN DIRECTA</span>
+              <h3 class="font-headline text-title-lg text-light-primary" data-design-text-token="title-lg">¿Necesita asesoría técnica inmediata?</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Nuestro equipo comercial atiende pedidos de ferreterías y cotizaciones de sistemas contra incendios de lunes a sábado.
+              </p>
+              <p class="font-mono text-mono-sm text-light-primary tabular-nums">098 784 8653 · 095 874 2705</p>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-navy text-light-on-primary py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-title-lg text-light-on-primary" data-design-text-token="title-lg">INSTALFERRI S.A.S.</h3>
+          <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">
+            Soluciones que construyen. Gran variedad de tuberías, accesorios, bombeo y ferretería industrial para distribuidores.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h4 class="font-label text-label-lg text-brand-amber" data-design-text-token="label-lg">Contacto comercial</h4>
+          <p class="font-mono text-mono-sm text-light-on-primary tabular-nums">098 784 8653 / 095 874 2705</p>
+          <p class="font-body text-body-md text-light-on-primary-container">instalferrisas@gmail.com</p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <h4 class="font-label text-label-lg text-brand-amber" data-design-text-token="label-lg">Canales oficiales</h4>
+          <p class="font-body text-body-md text-light-on-primary-container">Facebook · Instagram · TikTok</p>
+          <p class="font-label text-label-sm text-light-on-primary-container/80">Atención directa a ferreterías y mayoristas</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="5e961ae3af09e4b2===../../images/pvc_sch40.jpg|||a85008ec0b08f760===../../images/contraincendios.jpg|||39bd5ea393e8bdca===../../images/acero_carbon.jpg">
+    const PRODUCT_LINES = [
+      'Tubería y Accesorios PVC SCH-40',
+      'Tubería y Accesorios PVC Milimétricos',
+      'Tubería y Accesorios PVC Roscados',
+      'Tubería y Accesorios para Desagüe',
+      'Tubería y Accesorios Termofusión',
+      'Tubería y Accesorios Hidrinox',
+      'Tubería y Accesorios de Cobre',
+      'Tubería de Acero al Carbón S/C',
+      'Tubería y Accesorios Conduit y EMT',
+      'Equipos de Bombeo y Mangueras Flex',
+      'Sistemas y Accesorios Contra Incendios',
+      'Pegamentos, Selladores y Cintas Técnicas'
+    ];
+
+    const checklistEl = document.getElementById('lines-checklist');
+    const summaryCountEl = document.getElementById('summary-count');
+    const summaryCompanyEl = document.getElementById('summary-company');
+    const summaryCityEl = document.getElementById('summary-city');
+    const summaryLinesEl = document.getElementById('summary-lines');
+    const whatsappLink = document.getElementById('whatsapp-submit-link');
+    const emailLink = document.getElementById('email-submit-link');
+    const feedbackEl = document.getElementById('quote-feedback');
+
+    checklistEl.innerHTML = PRODUCT_LINES.map((line, index) => `
+      <label class="flex items-start gap-gutter-sm p-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary cursor-pointer transition-colors duration-state-change ease-state-change">
+        <input type="checkbox" name="productLine" value="${line}" id="line-${index}" class="mt-0.5 rounded border-light-outline text-light-primary focus:ring-0" />
+        <span class="font-body text-body-md text-light-on-surface">${line}</span>
+      </label>
+    `).join('');
+
+    function getSelectedLines() {
+      return Array.from(document.querySelectorAll('input[name="productLine"]:checked')).map((el) => el.value);
+    }
+
+    function updateSummary() {
+      const company = document.getElementById('company-name').value.trim();
+      const ruc = document.getElementById('company-ruc').value.trim();
+      const city = document.getElementById('company-city').value;
+      const phone = document.getElementById('company-phone').value.trim();
+      const notes = document.getElementById('order-notes').value.trim();
+      const priority = document.querySelector('input[name="priority"]:checked')?.value || 'Despacho inmediato (24h)';
+      const selected = getSelectedLines();
+
+      summaryCountEl.textContent = `${selected.length} ${selected.length === 1 ? 'línea' : 'líneas'}`;
+      summaryCompanyEl.textContent = company ? (ruc ? `${company} (${ruc})` : company) : 'Pendiente de ingresar';
+      summaryCityEl.textContent = `${city} · ${priority}`;
+
+      if (selected.length === 0) {
+        summaryLinesEl.innerHTML = '<li>Ninguna línea seleccionada aún.</li>';
+      } else {
+        summaryLinesEl.innerHTML = selected.map((item) => `<li class="flex items-center gap-gutter-xs"><span class="material-symbols-outlined text-body-md text-brand-amber" aria-hidden="true">check</span><span>${item}</span></li>`).join('');
+      }
+
+      const messageLines = [
+        'Hola INSTALFERRI S.A.S., solicito cotización mayorista:',
+        `• Empresa/Ferretería: ${company || 'No especificada'}`,
+        ruc ? `• RUC: ${ruc}` : null,
+        `• Ciudad: ${city}`,
+        phone ? `• Contacto: ${phone}` : null,
+        `• Modalidad: ${priority}`,
+        `• Líneas: ${selected.length ? selected.join(', ') : 'Catálogo general'}`,
+        notes ? `• Detalle: ${notes}` : null
+      ].filter(Boolean).join('\n');
+
+      whatsappLink.href = `https://wa.me/593987848653?text=${encodeURIComponent(messageLines)}`;
+      emailLink.href = `mailto:instalferrisas@gmail.com?subject=${encodeURIComponent(`Cotización Mayorista - ${company || 'Distribuidor'}`)}&body=${encodeURIComponent(messageLines)}`;
+    }
+
+    document.getElementById('quick-quote-form').addEventListener('input', updateSummary);
+    document.getElementById('quick-quote-form').addEventListener('change', updateSummary);
+
+    document.getElementById('quick-quote-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      updateSummary();
+      feedbackEl.classList.remove('hidden');
+      feedbackEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    document.getElementById('reset-form-btn').addEventListener('click', () => {
+      document.getElementById('quick-quote-form').reset();
+      feedbackEl.classList.add('hidden');
+      updateSummary();
+    });
+
+    const FEATURED_PRODUCTS = [
+      {
+        lineName: 'Tubería y Accesorios PVC SCH-40',
+        tag: 'PVC · ALTA PRESIÓN',
+        title: 'Tubería y Accesorios PVC SCH-40',
+        desc: 'Línea de alta rotación para ferreterías y contratistas. Incluye tubería cédula 40, codos de 90° y 45°, tees, neplos, uniones universales y tapones de alta resistencia a presión.',
+        diameters: 'Ø 1/2" hasta 8"',
+        norm: 'ASTM D-1785',
+        pack: 'Tubos 6 m / Cajas',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCpYZiXpaYdeEd7lJpb-eZhV-IFawAZVYg_OJ3TpxMvQTDsGSVrG16Q0pBZ9AEqmOTmnlejylCVJi1k2aDATNec9NF3VQKQwC26b7x8HjbtQgrFLpgzsXL2aHl5MW0uu0Hws8DV7qOJr4m6zYvJan6nU8FjRjhzGaExQrxSkFb1G1LplJraNG3br3cI_3prFgUXB-OSJc7qzm6Tab4FX1TjNrVuXZOyq_Ku_cKBCG9QNFg'
+      },
+      {
+        lineName: 'Sistemas y Accesorios Contra Incendios',
+        tag: 'PROTECCIÓN · CERTIFICADA',
+        title: 'Sistemas y Accesorios Contra Incendios',
+        desc: 'Equipos y accesorios certificados para redes húmedas y secas: válvulas OS&Y, gabinetes, rociadores, codos ranurados, manómetros y acoples de alta seguridad.',
+        diameters: 'Ø 1" hasta 8"',
+        norm: 'Ranurado UL/FM',
+        pack: 'Por proyecto o unidad',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrA3gwbjFNIGWLaO_9clCvYvKGy2TWgM3I1szHnYVR1VeBv1C-1-Y9hm_T6UVt1Bu9y75TbR27tHhVPLiSAWTblK7oNdeDiGgMV4iMlgaQhkeQJBqPOGSBOTCvLTewYZ0zftM4JQJOp6Y87HeUqPvedqfgoBOaJZ6ZMQhkjrn816JdKk0DTUleH4gkKt39qquxUs_7fidJiqx67r-Uozz8u4t2m7iL3rxezsXxXA2b9nG2zqzb4YNno'
+      },
+      {
+        lineName: 'Tubería de Acero al Carbón S/C',
+        tag: 'CATÁLOGO · ACERO S/C',
+        title: 'Tubería de Acero al Carbón S/C y Soldables',
+        desc: 'Tubería negra sin costura, codos y reducciones concéntricas para soldar, diseñada para redes industriales de vapor, aire comprimido y alta presión.',
+        diameters: 'Ø 1/2" hasta 12"',
+        norm: 'SCH-40 / SCH-80',
+        pack: 'Tramos 6 m / Lote',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrB4tIYACQu2PMZmaNqgL6pADjfET7bh_I4s0aclIYXH7sy5sP3NjWPT9ln4FVMO3noF2WSnwlHDnyTgcXOfV7eV43odKyclRK-gurpdzaoFxdJes56jblraAbe5UmJE9xUygVaMOP4zIYKpnvnQD5D08Lw5BnoNjuYNfnsjHyMKTsHPDzhEwAnjR7hpmdxp9IZxatSv4lu_96hSX4a1U6VdNRM065sfOHq9Y9LpciXglN-jD5E'
+      }
+    ];
+
+    let activeFeaturedIdx = 0;
+
+    function renderFeaturedProduct(idx) {
+      activeFeaturedIdx = idx;
+      const item = FEATURED_PRODUCTS[idx];
+      document.getElementById('featured-tag').textContent = item.tag;
+      document.getElementById('featured-product-heading').textContent = item.title;
+      document.getElementById('featured-desc').textContent = item.desc;
+      document.getElementById('featured-diameters').textContent = item.diameters;
+      document.getElementById('featured-norm').textContent = item.norm;
+      document.getElementById('featured-pack').textContent = item.pack;
+      const img = document.getElementById('featured-img');
+      img.src = item.image;
+      img.alt = item.title;
+
+      document.querySelectorAll('.featured-tab').forEach((tab, i) => {
+        tab.className = i === idx
+          ? 'featured-tab px-gutter-sm py-gutter-xs rounded bg-light-primary-container text-light-on-primary font-label text-label-sm'
+          : 'featured-tab px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm hover:bg-light-surface-container-low';
+      });
+    }
+
+    document.querySelectorAll('.featured-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        renderFeaturedProduct(Number(tab.dataset.featuredIdx));
+      });
+    });
+
+    document.getElementById('featured-add-btn').addEventListener('click', () => {
+      const targetLine = FEATURED_PRODUCTS[activeFeaturedIdx].lineName;
+      const checkbox = Array.from(document.querySelectorAll('input[name="productLine"]')).find((el) => el.value === targetLine);
+      if (checkbox && !checkbox.checked) {
+        checkbox.checked = true;
+      }
+      updateSummary();
+      document.getElementById('lines-checklist').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+
+    updateSummary();
+  </script>
+
+
+</body></html>

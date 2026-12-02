@@ -1,0 +1,6 @@
+{
+  "name": "INSTALFERRI S.A.S. — Catálogo Comercial y Cotización Mayorista",
+  "description": "Catálogo mayorista de tuberías, accesorios, equipos de bombeo y sistemas contra incendios para ferreterías y distribuidores — INSTALFERRI S.A.S.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
